@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Pending</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Order Pending</h2>
+    <p id="orderDetails"></p>
+    <div class="loading">⏳ Your order is pending...</div>
+    <a href="payment.html" class="btn">Proceed to Pay</a>
+  </div>
+
+  <script>
+    const name = localStorage.getItem("serviceName");
+    const price = localStorage.getItem("servicePrice");
+    document.getElementById("orderDetails").innerText =
+      `You selected: ${name} (₹${price})`;
+  </script>
+</body>
+</html>
